@@ -18,6 +18,7 @@ return {
         },
       },
       oxlint = {
+        filetypes = { "javascript", "javascriptreact", "typescript", "typescriptreact" },
         settings = { format = false, run = "onSave" },
         flags = {
           allow_incremental_sync = false,
