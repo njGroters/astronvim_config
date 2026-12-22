@@ -5,16 +5,16 @@
 -- The cool kids say no to lua
 vim.cmd [[
     set wrap
-    set tabstop=4
-    set shiftwidth=4
+    set tabstop=2
+    set shiftwidth=2
     set expandtab
 
     " Fix for 'Press ENTER' after writes
     set cmdheight=1
-    
+
     " Remove search highlights
     nmap <F9> :nohl
-    
+
     "This allows for change paste motion cp{motion}
     nmap <silent> cp :set opfunc=ChangePaste<CR>g@
     function! ChangePaste(type, ...)
