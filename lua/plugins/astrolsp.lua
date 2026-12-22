@@ -6,9 +6,9 @@ return {
   "AstroNvim/astrolsp",
   ---@type AstroLSPOpts
   opts = {
-    servers = { "tsgo" },
+    servers = { "tsc" },
     config = {
-      tsgo = {
+      tsc = {
         capabilities = {
           experimental = {
             hoverVerbosityLevel = true,
