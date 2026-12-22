@@ -9,7 +9,13 @@ return {
     servers = { "tsgo" },
     config = {
       tsgo = {
+        capabilities = {
+          experimental = {
+            hoverVerbosityLevel = true,
+          },
+        },
         settings = {
+          ["js/ts"] = { maximumHoverLength = 5000 },
           typescript = {
             format = {
               enable = false,
