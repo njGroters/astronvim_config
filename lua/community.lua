@@ -14,6 +14,7 @@ return {
   { import = "astrocommunity.pack.terraform" },
   { import = "astrocommunity.pack.rust" },
   { import = "astrocommunity.pack.yaml" },
+  { import = "astrocommunity.pack.json" },
   { import = "astrocommunity.pack.docker" },
   { import = "astrocommunity.programming-language-support.csv-vim" },
 }
