@@ -6,6 +6,9 @@ return {
   "AstroNvim/astrolsp",
   ---@type AstroLSPOpts
   opts = {
+    features = {
+      codelens = false,
+    },
     servers = { "tsc" },
     config = {
       tsc = {
