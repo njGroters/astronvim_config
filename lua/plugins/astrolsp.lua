@@ -20,6 +20,13 @@ return {
           },
         },
       },
+      taplo = {
+        settings = {
+          --  Workaround for nonsense of being nonfunctional outside git directories
+          -- (https://github.com/helix-editor/helix/issues/3897#issuecomment-2361674437)
+          root_dir = { ".git", "*.toml" },
+        },
+      },
     },
     mappings = {
       n = {
